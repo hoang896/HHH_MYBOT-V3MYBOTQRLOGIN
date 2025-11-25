@@ -1,0 +1,5 @@
+{
+	"cookie": {"url":"https://chat.zalo.me","cookies":[{"name":"_ga_1J0YGQPT22","value":"GS2.1.s1752431904$o2$16$j48$l0$h0"},{"name":"_ga_RYD7END4JE","value":"GS2.2.s1756907128$o6$g1$$j60$l0$h0"},{"name":"_ga_907M127EPP","value":"GS2.1.$g1$$j60$l0$h0"},{"name":"_ga_YS1V643LGV","value":"GS2.1.s1756907128$o2$g1$t1756907612$j60$l0$h0"},{"name":"_ga","value":"GA1.2.794866531.1747058884"},{"name":"__zi","value":"3000..1"},{"name":"__zi-legacy","value":"3000..1"},{"name":"_zlang","value":"vn"},{"name":"_gid","value":"GA1.2.433349010.1758466893"},{"name":"zpsid","value":"N4BF.443964444.9.---AHrzi"},{"domain":".chat.zalo.me","expirationDate":1759071704.04645,"hostOnly":false,"httpOnly":true,"name":"zpw_sek","path":"/","sameSite":"lax","secure":true,"session":false,"storeId":"0","value":"1yM8.443964444.a0."},{"name":"app.event.zalo.me","value":"2342358231900720136"},{"name":"_gat","value":"1"}]},
+    "imei": "3e7904f1-94ef-4790-bce8-3fa31b52dd6ebc517e5492d43d77e61c",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0"
+}

@@ -1,0 +1,11 @@
+2025-09-30 04:10:51 - Mã Lỗi: undefined - > Chú Thích Lỗi Tin Nhắn: handleChatWithGame is not defined
+Nội Dung Lỗi: ReferenceError: handleChatWithGame is not defined
+    at handleOnChatUser (file:///D:/Desktop/HHH_MYBOT/HHH_MYBOT/src/service-debug/service.js:72:3)
+    at messagesUser (file:///D:/Desktop/HHH_MYBOT/HHH_MYBOT/src/automations/event-send-msg.js:213:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Listener.<anonymous> (file:///D:/Desktop/HHH_MYBOT/HHH_MYBOT/src/index.js:166:5)
+2025-09-30 04:11:01 - Mã Lỗi: undefined - > Chú Thích Lỗi Tin Nhắn: handleChatWithGame is not defined
+Nội Dung Lỗi: ReferenceError: handleChatWithGame is not defined
+    at handleOnChatUser (file:///D:/Desktop/HHH_MYBOT/HHH_MYBOT/src/service-debug/service.js:72:3)
+    at messagesUser (file:///D:/Desktop/HHH_MYBOT/HHH_MYBOT/src/automations/event-send-msg.js:213:17)
+    at async Listener.<anonymous> (file:///D:/Desktop/HHH_MYBOT/HHH_MYBOT/src/index.js:166:5)
